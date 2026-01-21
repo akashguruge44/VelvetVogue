@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Vogue | Sign Up</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 900px;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+      overflow: hidden;
+    }
+    .left {
+      background: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+    .left h1 {
+      font-size: 48px;
+      margin: 0;
+      font-family: Georgia, serif;
+    }
+    .left p {
+      margin: 20px 0;
+      text-align: center;
+      color: #bbb;
+    }
+    .left img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    .right {
+      background: #fff;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .right h2 {
+      margin: 0 0 10px;
+      font-size: 28px;
+    }
+    .right p {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    label {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    input {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    input:focus {
+      outline: none;
+      border-color: #000;
+    }
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .actions a {
+      color: #666;
+      text-decoration: none;
+    }
+    .actions a:hover {
+      text-decoration: underline;
+    }
+    button {
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #000;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #999;
+      font-size: 12px;
+    }
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #ddd;
+    }
+    .social {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .social button {
+      background: #fff;
+      border: 1px solid #ccc;
+      color: #333;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+      text-align: center;
+      color: #aaa;
+    }
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .left {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>Velvet Vogue</h1>
+      <p>Join Velvet Vogue — minimalist, premium experience. Create your account and get access to exclusive drops and updates.</p>
+      
+    </div>
+    <div class="right">
+      <h2>Create account</h2>
+      <p>Sign up to Velvet Vogue — black, white, beautiful.</p>
+      <form>
+        <div>
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@velvet.com" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="At least 8 characters" required />
+        </div>
+        <div>
+          <label for="confirm">Confirm password</label>
+          <input type="password" id="confirm" name="confirm" placeholder="Repeat password" required />
+        </div>
+        <div class="actions">
+          <label><input type="checkbox" /> Show password</label>
+          <a href="#">Already have an account?</a>
+        </div>
+        <button type="submit">Create account</button>
+        <div class="divider">or sign up with</div>
+        <div class="social">
+          <button type="button">Continue with Google</button>
+          <button type="button">Continue with Apple</button>
+        </div>
+      </form>
+      <footer>© 2025 Velvet Vogue — Minimal, premium.</footer>
+    </div>
+  </div>
+</body>
+</html>

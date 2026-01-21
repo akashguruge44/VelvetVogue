@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Tee - Velvet Vogue</title>
+  <style>
+    /* Global Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #222;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 1px solid #eee;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .search-bar {
+      border: 1px solid #ddd;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    /* Main Layout */
+    .container {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 30px;
+      padding: 30px 40px;
+    }
+
+    /* Sidebar */
+    .sidebar h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .filter {
+      margin-bottom: 20px;
+    }
+
+    .filter h3 {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .filter ul {
+      list-style: none;
+    }
+
+    .filter ul li {
+      font-size: 14px;
+      margin-bottom: 6px;
+      cursor: pointer;
+    }
+
+    /* Product Grid */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transform: translateY(-4px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .product-card h4 {
+      font-size: 14px;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    .product-card p {
+      font-size: 13px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>VELVET VOGUE</h1>
+    <nav>
+      <ul>
+        <li><a href="Home.html">MEN</a></li>
+        <li><a href="Women Dresses.html">WOMEN</a></li>
+        <li><a href="Bags.html">ACCESSORIES</a></li>
+        <li><a href="#">GIFTS</a></li>
+      </ul>
+    </nav>
+    <input class="search-bar" type="text" placeholder="Search for a Product">
+  </header>
+
+  <!-- Main Section -->
+  <div class="container">
+    <!-- Sidebar Filters -->
+    <aside class="sidebar">
+      <h2>Men's Tee</h2>
+      <div class="filter">
+        <h3>Availability</h3>
+        <ul>
+          <li>In Stock</li>
+          <li>Out of Stock</li>
+        </ul>
+      </div>
+
+      <div class="filter">
+        <h3>Price</h3>
+        <ul>
+          <li>Under Rs20</li>
+          <li>Rs20 - Rs50</li>
+          <li>Rs50+</li>
+        </ul>
+      </div>
+
+      <div class="filter">
+        <h3>Size</h3>
+        <ul>
+          <li>S</li>
+          <li>M</li>
+          <li>L</li>
+          <li>XL</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Product Grid -->
+    <section class="products">
+      <div class="product-card">
+        <img src="watch.jpg" alt="T-Shirt">
+        <h4>Classic Seamless T-Shirt</h4>
+        <p>12 Colors | Fitted</p>
+        
+      </div>
+
+      <div class="product-card">
+        <img src="ziplock.jpg" alt="Long Sleeve">
+        <h4>1/4 Zip Long Sleeve Tee</h4>
+        <p>3 Colors | Sleeve tee</p>
+      </div>
+
+      <div class="product-card">
+        <img src="ranglon.jpg" alt="Raglan Tee">
+        <h4>Seamless Raglan Tee</h4>
+        <p>4 Colors | Regular Fit</p>
+      </div>
+
+      <div class="product-card">
+        <img src="regular.jpg" alt="Performance Tee">
+        <h4>Performance Tee</h4>
+        <p>10 Colors | Regular Fit</p>
+      </div>
+    </section>
+  </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Vogue Footer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 40px 60px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .footer-column {
+      flex: 1;
+      margin: 15px;
+      min-width: 180px;
+    }
+
+    .footer-column h3 {
+      font-size: 16px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .footer-column a {
+      display: block;
+      text-decoration: none;
+      color: #bbb;
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    .footer-column a:hover {
+      color: #fff;
+    }
+
+    .footer-btn {
+      background: #fff;
+      border: none;
+      color: #000;
+      padding: 10px 20px;
+      margin: 10px 0;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      display: block;
+    }
+
+    .footer-btn:hover {
+      background: #ddd;
+    }
+
+    .footer-payments {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 20px 0;
+      flex-wrap: wrap;
+    }
+
+    .footer-payments img {
+      height: 35px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+    }
+
+    .footer-links a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #bbb;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    /* Social icons */
+    .footer-social {
+      margin-top: 15px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 15px;
+    }
+
+    .footer-social a {
+      color: #fff;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    /* Floating chat button */
+    .chat-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #000;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+
+    .chat-btn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <!-- Menu -->
+      <div class="footer-column">
+        <h3>MENU</h3>
+        <a href="#">Home</a>
+        <a href="#">Last Chance</a>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-column">
+        <h3>SUPPORT</h3>
+        <a href="#">FAQ</a>
+        <a href="#">Delivery</a>
+        <a href="#">Make A Return</a>
+        <a href="#">Orders</a>
+        <a href="#">Returns</a>
+        <a href="#">Submit A Request</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <!-- My Account -->
+      <div class="footer-column">
+        <h3>MY ACCOUNT</h3>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+      </div>
+
+      <!-- Buttons -->
+      <div class="footer-column extra">
+        <button class="footer-btn">EMAIL SIGN UP</button>
+        <button class="footer-btn">TRACK YOUR ORDER</button>
+      </div>
+    </div>
+
+
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      <p>© 2025 | Velvet Vogue | All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="#">Contact Information</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <!-- Floating Chat -->
+  <a href="#" class="chat-btn">💬 Chat</a>
+
+
+
+
+</body>
+</html>
+
+

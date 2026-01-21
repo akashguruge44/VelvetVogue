@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account | Velvet Vogue</title>
+<link rel="stylesheet" href="VelvetVogue.Css">
+</head>
+<body>
+    <nav>
+         <div class="logo">The Velvet Vogue Clothing Brand</div>
+         <ul>
+             <li><a  href="Home.html">Home</a></li>
+             <li><a href="Men.html">Mens</a></li>
+             <li><a href="Womens.html">Womens</a></li>
+             <li><a href="Accessories.html">Accessories</a></li>
+             <li><a class="active"  href="SignupAccount.html">Account</a></li>
+             <li><a href="cart.html">Cart </a></li>
+           
+
+         </ul>
+     </nav>
+
+<header class="hero-account">
+    <div class="container">
+        <h1>My Account</h1>
+        <p>Sign up or log in to your Velvet Vogue account</p>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="account-box">
+        <h2>Create Account</h2>
+        <form id="signup-form">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" required>
+
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" required>
+
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <div class="account-box">
+        <h2>Log In</h2>
+        <form id="login-form">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" required>
+
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required>
+
+            <button type="submit">Log In</button>
+        </form>
+    </div>
+</main>
+
+
+
+<script>
+// Store year in footer
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Handle sign up
+document.getElementById("signup-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const name = document.getElementById("signup-name").value;
+    const email = document.getElementById("signup-email").value;
+    const password = document.getElementById("signup-password").value;
+
+    const user = { name, email, password };
+    localStorage.setItem("velvetUser", JSON.stringify(user));
+    alert("Account created successfully!");
+});
+
+// Handle log in
+document.getElementById("login-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const email = document.getElementById("login-email").value;
+    const password = document.getElementById("login-password").value;
+
+    const storedUser = JSON.parse(localStorage.getItem("velvetUser"));
+
+    if (storedUser && storedUser.email === email && storedUser.password === password) {
+        alert(`Welcome back, ${storedUser.name}!`);
+    } else {
+        alert("Invalid email or password.");
+    }
+});
+</script>
+<!-- ===== PAGE CONTENT HERE ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>Velvet Vogue Clothing Brand</h3>
+            <p>Email: VelvetVogue@gmail.com | +94 71 234 5678</p>
+        </div>
+        <div class="footer-right">
+            <a href="#"><img src="facebook.PNG" alt="Facebook"></a>
+            <a href="#"><img src="twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="insta.PNG" alt="Instagram"></a>
+        </div>
+    </div>
+    <hr>
+    <p class="footer-bottom">© 2025 Velvet Vogue. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
